@@ -1,0 +1,18 @@
+{
+  "_notice": "示例/示意：这是 synthetic_fixture.txt 的合成结果片段，不是正式案例结果。",
+  "case_id": "synthetic-selftest",
+  "status": "success",
+  "title": "Synthetic Column Study",
+  "page_count": 2,
+  "paper_md": "paper.md",
+  "sections": [],
+  "formulas": [
+    {
+      "text": "Left second = α + β.",
+      "latex": null,
+      "latex_source": null,
+      "detection": "observed_text_heuristic"
+    }
+  ],
+  "unresolved_contract_fields": []
+}

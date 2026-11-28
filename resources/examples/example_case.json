@@ -1,0 +1,11 @@
+{
+  "_notice": "示例/示意：仅供标准库自测，不是正式案例结果。",
+  "case_id": "synthetic-selftest",
+  "output_contract": {
+    "title": {"type": "string"},
+    "page_count": {"type": "integer"},
+    "paper_md": {"type": "string"},
+    "sections": {"type": "array"},
+    "formulas": {"type": "array"}
+  }
+}

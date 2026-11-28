@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "weekly-skill result base contract",
+  "description": "静态基础结构；实际 output_contract 字段由 verify_parse.py 结合 case.json 检查。",
+  "type": "object",
+  "required": ["case_id", "status", "run_status", "paper_md", "parse_map", "artifacts", "warnings", "errors", "output_contract_fields", "unresolved_contract_fields"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["success", "partial", "failed"]},
+    "run_status": {"type": "object"},
+    "paper_md": {"const": "paper.md"},
+    "parse_map": {"const": "parse-map.json"},
+    "artifacts": {
+      "type": "object",
+      "required": ["paper_md", "parse_map"],
+      "properties": {"paper_md": {"const": "paper.md"}, "parse_map": {"const": "parse-map.json"}}
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "errors": {"type": "array", "items": {"type": "string"}},
+    "output_contract_fields": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "unresolved_contract_fields": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+  },
+  "additionalProperties": true
+}

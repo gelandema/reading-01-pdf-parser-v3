@@ -1,0 +1,15 @@
+# 示例/示意：两页双栏合成文本块；不是任何正式案例的 PDF 或答案。
+# page|x0|y0|x1|y1|font_size|text
+1|230|10|370|24|9|ACME JOURNAL
+1|50|55|550|82|18|Synthetic Column Study
+1|50|120|250|140|10|Left first.
+1|330|120|550|140|10|Right first.
+1|50|180|250|200|10|Left second = α + β.
+1|330|180|550|200|10|Right second.
+1|250|770|350|786|9|Example Press
+2|230|10|370|24|9|ACME JOURNAL
+2|50|90|250|110|10|Page two left.
+2|330|90|550|110|10|Page two right.
+2|50|145|250|165|10|Page two left again.
+2|330|145|550|165|10|Page two right again.
+2|250|770|350|786|9|Example Press
